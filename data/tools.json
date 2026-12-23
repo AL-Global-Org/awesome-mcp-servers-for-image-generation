@@ -241,6 +241,34 @@
         "latestReleaseDate": "2026-12-17",
         "checkedAt": "2026-12-21"
       }
+    },
+    {
+      "n": 7,
+      "name": "MartLLM",
+      "tagline": "hosted server over 340+ image, video, music and speech models and chat, priced per call before it runs",
+      "homepage": "https://martllm.com",
+      "docs": "https://github.com/AL-Global-Org/martllm#install-in-your-coding-agent",
+      "pricing": "https://martllm.com/llm-api-pricing",
+      "claudeConnection": "Hosted remote MCP server over streamable HTTP, added with one `claude mcp add` and a Bearer key",
+      "restApi": true,
+      "modelSupport": "48 media tools across image, video, music, speech and transcription, plus chat; models are supplied by third-party sellers",
+      "freeTier": "no",
+      "repo": "AL-Global-Org/martllm",
+      "note": "Media jobs are async: `start_video` returns a job id for `wait_job`. Links to finished media expire, roughly 3 hours for video and music and 15 minutes for images, so download what you want to keep.",
+      "quickstart": [
+        {
+          "label": "Connector line from the repo README, key read from a file you create first:",
+          "lang": "bash",
+          "code": "claude mcp add --transport http uberllm https://api.martllm.com/mcp --header \"Authorization: Bearer ull_...\""
+        }
+      ],
+      "capabilities": {
+        "hostedEndpoint": true,
+        "multiStepPipelines": true,
+        "permanentUrls": false,
+        "spendCeiling": true,
+        "oauthAuth": true
+      }
     }
   ]
 }
